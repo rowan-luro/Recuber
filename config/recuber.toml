@@ -1,0 +1,22 @@
+# Recuber
+# Restart the game after a change.
+
+[recuber]
+# false turns the plugin off without removing it.
+enabled = true
+# true writes extra details to the log, for bug reports.
+debug = false
+
+# Button positions, in layout pixels from the panel's top-left corner.
+# Mouse and keyboard, cube panel.
+cube_x = 648
+cube_y = 986
+# Mouse and keyboard, stash panel (gems, runes and materials tabs).
+stash_x = 648
+stash_y = 1256
+# Controller, cube panel.
+cube_pad_x = 717
+cube_pad_y = 899
+# Controller, stash panel (gems, runes and materials tabs).
+stash_pad_x = 648
+stash_pad_y = 1256
